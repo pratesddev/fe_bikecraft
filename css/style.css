@@ -1,7 +1,8 @@
 @import "./global/global.css";
+@import "./global/header.css";
+@import "./global/footer.css";
 @import "./utilidades/tipografia.css";
 @import "./utilidades/cores.css";
-@import "./global/header.css";
 @import "./home/introducao.css";
 @import "./home/tecnologia.css";
 @import "./home/parceiros.css";
