@@ -14,6 +14,7 @@
 @import "./home/depoimento.css";
 /* === BICICLETAS === */
 @import "./bicicletas/bicicletas-lista.css";
+@import "./bicicletas/bicicletas.css";
 /* === SEGUROS === */
 @import "./seguros/seguros.css";
 /* === TERMOS === */
