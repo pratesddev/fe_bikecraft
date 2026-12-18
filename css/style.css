@@ -6,7 +6,6 @@
 @import "./utilidades/tipografia.css";
 @import "./utilidades/cores.css";
 @import "./utilidades/componentes.css";
-
 /* === HOME === */
 @import "./home/introducao.css";
 @import "./home/tecnologia.css";
@@ -21,3 +20,6 @@
 @import "./seguros/perguntas.css";
 /* === TERMOS === */
 @import "./termos/termos.css";
+/* === BICICLETA === */
+@import "./bicicleta/bicicleta.css";
+@import "./bicicleta/seguro.css";
